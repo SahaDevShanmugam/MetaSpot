@@ -4,6 +4,8 @@
 
 Columbia University | EECS E6893 - Big Data Analytics
 
+Video Demo: https://www.ee.columbia.edu/~cylin/course/bigdata/projects/
+
 ## Project Overview
 
 MetaSpot investigates whether AI-guided selective analysis can locate small breast cancer metastases under limited computational and tissue-review budgets.
