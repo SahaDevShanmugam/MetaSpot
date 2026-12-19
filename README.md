@@ -4,7 +4,7 @@
 
 Columbia University | EECS E6893 - Big Data Analytics
 
-Video Demo: https://www.ee.columbia.edu/~cylin/course/bigdata/projects/
+Video Demo: https://youtu.be/x6cbJxCurtA
 
 ## Project Overview
 
